@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.pkl
+mlruns/
+mlartifacts/
+*.db
